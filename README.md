@@ -23,8 +23,12 @@ The extension is licensed under GPL v2+, same as the TYPO3 Core. See the LICENSE
 
 The extension is highly inspired from https://review.typo3.org/c/Packages/TYPO3.CMS/+/66214 - thanks to Guide Schmechel for the initial work.
 
-## Sharing our expertise
+## Credits
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help
-us deliver value in client projects. As part of the way we work, we focus on testing and best practices to ensure
-long-term performance, reliability, and results in all our code.
+Text Tracks is maintained by
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=text-tracks), Stuttgart, Germany.
+
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=text-tracks)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
