@@ -13,6 +13,7 @@ namespace B13\TextTracks;
  */
 
 use TYPO3\CMS\Core\Resource\FileInterface;
+use TYPO3\CMS\Core\Resource\Rendering\RendererRegistry;
 use TYPO3\CMS\Core\Resource\Rendering\VideoTagRenderer;
 use TYPO3\CMS\Core\Resource\File;
 use TYPO3\CMS\Core\Resource\FileReference;
@@ -37,8 +38,21 @@ class VideoTagWithTextTracksRenderer extends VideoTagRenderer
 
     public function render(FileInterface $file, $width, $height, array $options = []): string
     {
-        $result = parent::render($file, $width, $height, $options);
+        $result = $this->renderVideoTag($file, $width, $height, $options);
         return str_replace('</video>', $this->renderTracks($file) . '</video>', $result);
+    }
+
+    /**
+     * Use the next matching video renderer (e.g. of EXT:poster_image), so its output is kept
+     */
+    protected function renderVideoTag(FileInterface $file, $width, $height, array $options): string
+    {
+        foreach (GeneralUtility::makeInstance(RendererRegistry::class)->getRendererInstances() as $renderer) {
+            if ($renderer instanceof VideoTagRenderer && !$renderer instanceof self && $renderer->canRender($file)) {
+                return $renderer->render($file, $width, $height, $options);
+            }
+        }
+        return parent::render($file, $width, $height, $options);
     }
 
     protected function renderTracks(FileInterface $file): string
