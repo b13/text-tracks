@@ -11,17 +11,19 @@ with video files when editing the metadata of a video file.
 
     composer req b13/text-tracks
 
+Text Tracks supports TYPO3 v13.4 and v14.
+
 ## Usage
 
 Choose any local video in your file list, and you will see that you can
-now choose a VTT files when editing the video, which is then rendered in the
+now choose VTT files when editing the video, which is then rendered in the
 frontend.
 
 ## License
 
 The extension is licensed under GPL v2+, same as the TYPO3 Core. See the LICENSE file.
 
-The extension is highly inspired from https://review.typo3.org/c/Packages/TYPO3.CMS/+/66214 - thanks to Guide Schmechel for the initial work.
+The extension is highly inspired from https://review.typo3.org/c/Packages/TYPO3.CMS/+/66214 - thanks to Guido Schmechel for the initial work.
 
 ## Credits
 
