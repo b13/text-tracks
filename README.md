@@ -11,7 +11,9 @@ with video files when editing the metadata of a video file.
 
     composer req b13/text-tracks
 
-Text Tracks supports TYPO3 v13.4 and v14.
+Text Tracks supports TYPO3 v13.4 and v14. The system extension
+`filemetadata` needs to be installed, as it provides the metadata fields this
+extension adds the text tracks to.
 
 ## Usage
 

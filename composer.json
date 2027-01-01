@@ -19,6 +19,9 @@
         "phpstan/phpstan": "^2.0",
         "saschaegerer/phpstan-typo3": "^2.0 || ^3.0"
     },
+    "suggest": {
+        "typo3/cms-filemetadata": "Required to select text tracks in the metadata of a video file"
+    },
     "autoload": {
         "psr-4": {
             "B13\\TextTracks\\": "Classes/"
